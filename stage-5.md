@@ -60,6 +60,8 @@ No newer releases found
 
 The command can print `No newer releases found` even when an image with a newer K3s version exists, as it does here. Pick the image tag by hand then, as in the next section. The command writes `k3sv1.34.11` in the current image name. To pull an image, use the spelling on quay.io, with `k3s-v`.
 
+Kairos v4 has weekly releases, and the Kairos part of an image tag changes with each one (`v4.3.0` in these examples). Tags do not float, so the commands in this workshop use fixed tags. They stay valid, and they keep the K3s versions that the upgrade path needs. To use the newest Kairos v4 instead, open the tag list on quay.io, pick the newest Hadron tag that has the K3s version you want, and use it in the commands below. Newer tags can carry only newer K3s versions, so do not skip a K3s minor version.
+
 Browse all images at: https://quay.io/organization/kairos
 
 ### Option 2: Your custom image from Stage 3/4

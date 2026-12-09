@@ -46,7 +46,7 @@ RUN apt-get update && \
     rm -rf /var/lib/apt/lists/*
 
 # "Kairosify" the image
-RUN --mount=type=bind,from=quay.io/kairos/kairos-init:v4.3.0,src=/kairos-init,dst=/kairos-init \
+RUN --mount=type=bind,from=quay.io/kairos/kairos-init:latest,src=/kairos-init,dst=/kairos-init \
     /kairos-init --stage all \
       --level debug \
       --provider k3s \
